@@ -1,0 +1,9 @@
+{
+  "name": "DemoStream Pro",
+  "description": "A high-performance screen recording tool with built-in webcam overlay (Picture-in-Picture) and AI-powered tutorial enhancement.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ]
+}
